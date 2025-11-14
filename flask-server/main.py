@@ -16,14 +16,14 @@ SENSORES_INFO = {
     "sensor_5": {"N": 86, "P": 39, "K": 40, "rainfall": 12.0, "organic_matter": 2.6, "label": "cotton"},
 }
 
-THINGSBOARD_URL1 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
-THINGSBOARD_URL2 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
-THINGSBOARD_URL3 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
-THINGSBOARD_URL4 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
-THINGSBOARD_URL5 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
+THINGSBOARD_URL1 = "http://thingsboard.cloud/api/v1/omssraywyw6vi57ok3uq/telemetry"
+THINGSBOARD_URL2 = "http://thingsboard.cloud/api/v1/rhghqz6bjjm7o5rvuxnj/telemetry"
+THINGSBOARD_URL3 = "http://thingsboard.cloud/api/v1/ri3x2n5921ld8s13yylx/telemetry"
+THINGSBOARD_URL4 = "http://thingsboard.cloud/api/v1/8fuag1g0mdbxe84m4wcy/telemetry"
+THINGSBOARD_URL5 = "http://thingsboard.cloud/api/v1/u33h7nnyuxsrsvujhtjj/telemetry"
 
 # Para la capacidad de agua
-THINGSBOARD_URL6 = "http://demo.thingsboard.io/api/v1/<ACCESS_TOKEN>/telemetry"
+THINGSBOARD_URL6 = "http://thingsboard.cloud/api/v1/484wvexsqls7skrazel6/telemetry"
 
 
 url_map = {
